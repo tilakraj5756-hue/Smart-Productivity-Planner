@@ -1,0 +1,193 @@
+/* =========================
+   CSS RESET & BASE
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f6f7fb;
+  color: #1f2937;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.inputs,
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+/* =========================
+   FORM ELEMENTS
+========================= */
+input,
+select {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  min-width: 140px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+button {
+  background: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+.filters button {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.filters button:hover {
+  background: #d1d5db;
+}
+
+/* =========================
+   LISTS
+========================= */
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  background: #f9fafb;
+}
+
+/* =========================
+   TASK STATES
+========================= */
+.done {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Priority */
+.high { color: #dc2626; font-weight: 600; }
+.medium { color: #d97706; }
+.low { color: #059669; }
+
+/* Deadlines */
+.overdue {
+  background: #fee2e2;
+}
+
+.due-soon {
+  background: #fff7ed;
+}
+
+/* =========================
+   TAGS
+========================= */
+.tag {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  color: #374151;
+}
+
+/* =========================
+   HABITS
+========================= */
+.habit-done {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* =========================
+   WEEKLY PLANNER
+========================= */
+.day {
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.overload {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+}
+
+/* =========================
+   INSIGHTS DASHBOARD
+========================= */
+.stat {
+  background: linear-gradient(135deg, #eef2ff, #ffffff);
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .inputs,
+  .filters {
+    flex-direction: column;
+  }
+
+  input,
+  select,
+  button {
+    width: 100%;
+  }
+}
+
+
+

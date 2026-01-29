@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Productivity Planner</title>
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<h1>🧠 Smart Productivity Planner</h1>
+
+<!-- TASKS -->
+<section>
+  <h2>📋 Tasks</h2>
+
+  <div class="inputs">
+    <input id="taskInput" placeholder="Task name">
+    <select id="prioritySelect">
+      <option>High</option>
+      <option>Medium</option>
+      <option>Low</option>
+    </select>
+
+    <select id="categorySelect">
+      <option>Work</option>
+      <option>Personal</option>
+      <option>Study</option>
+    </select>
+
+    <input type="date" id="dueDateInput">
+    <button id="addTaskBtn">Add Task</button>
+  </div>
+
+  <div class="filters">
+    <button data-filter="All">All</button>
+    <button data-filter="Work">Work</button>
+    <button data-filter="Personal">Personal</button>
+    <button data-filter="Study">Study</button>
+  </div>
+
+  <h3>🟢 Active Tasks</h3>
+  <ul id="taskList"></ul>
+
+  <h3>✅ Completed Tasks</h3>
+  <ul id="completedTaskList"></ul>
+</section>
+
+<!-- HABITS -->
+<section>
+  <h2>🔥 Habits</h2>
+  <input id="habitInput" placeholder="New habit">
+  <button id="addHabitBtn">Add Habit</button>
+  <ul id="habitList"></ul>
+</section>
+
+<!-- WEEKLY PLANNER -->
+<section>
+  <h2>📆 Weekly Planner</h2>
+
+  <input id="weekTaskInput" placeholder="Task">
+  <input type="number" id="hoursInput" placeholder="Hours">
+  <select id="daySelect">
+    <option>Monday</option>
+    <option>Tuesday</option>
+    <option>Wednesday</option>
+    <option>Thursday</option>
+    <option>Friday</option>
+  </select>
+  <button id="addWeekTask">Add</button>
+
+  <div id="planner"></div>
+</section>
+
+<!-- INSIGHTS -->
+<section>
+  <h2>📊 Productivity Insights</h2>
+  <div id="insights"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+  
+
